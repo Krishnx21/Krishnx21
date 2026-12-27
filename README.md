@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/studio-hero.svg" width="100%" alt="Krishna Kumar — Full-stack developer and AI explorer" />
+<img src="./assets/profile-hero-3d-v2.jpg" width="100%" alt="Krishna Kumar — Full-stack developer and AI explorer, with a luminous glass crystal above a titanium platform" />
 
 <br />
 
@@ -21,19 +21,19 @@ My current playground is **cloud-native applications, AI-assisted tools, and sys
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/Krishnx21/CertiVault"><img src="./assets/certivault-card.svg" alt="CertiVault security illustration" width="100%" /></a>
+<a href="https://github.com/Krishnx21/CertiVault"><img src="./assets/certivault-3d-v2.jpg" alt="3D titanium document vault with a glowing shield" width="100%" /></a>
 <br /><strong><a href="https://github.com/Krishnx21/CertiVault">CertiVault ↗</a></strong>
 <br />A cloud-native document vault with verification, sharing, audit trails and role-based permissions.
 <br /><br /><sub>TypeScript · Cloud · RBAC</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Krishnx21/Cloud-File-Sharing-URL"><img src="./assets/cloud-sharing-card.svg" alt="Cloud file sharing illustration" width="100%" /></a>
+<a href="https://github.com/Krishnx21/Cloud-File-Sharing-URL"><img src="./assets/cloud-sharing-3d-v2.jpg" alt="3D sapphire cloud above a storage platform" width="100%" /></a>
 <br /><strong><a href="https://github.com/Krishnx21/Cloud-File-Sharing-URL">Cloud File Sharing ↗</a></strong>
 <br />Upload and share files through secure, expirable links.
 <br /><br /><sub>JavaScript · Node.js · REST</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Krishnx21/AI-Resume-Analyzer"><img src="./assets/resume-analyzer-card.svg" alt="AI resume analysis illustration" width="100%" /></a>
+<a href="https://github.com/Krishnx21/AI-Resume-Analyzer"><img src="./assets/resume-analyzer-3d-v2.jpg" alt="3D lavender glass document with an illuminated sparkle" width="100%" /></a>
 <br /><strong><a href="https://github.com/Krishnx21/AI-Resume-Analyzer">AI Resume Analyzer ↗</a></strong>
 <br />An AI-powered web app that reviews resumes and suggests improvements.
 <br /><br /><sub>JavaScript · AI API</sub>
@@ -45,6 +45,11 @@ My current playground is **cloud-native applications, AI-assisted tools, and sys
 
 ## ⌘  Developer toolkit
 
+<img src="./assets/stack-3d-v2.svg" width="100%" alt="Layered architecture diagram showing interface, services, data and cloud delivery technologies" />
+
+<details>
+<summary>Full technology list</summary>
+
 | Layer | Technologies |
 | --- | --- |
 | **Languages** | `TypeScript` · `JavaScript` · `Python` · `Java` · `C++` |
@@ -53,6 +58,8 @@ My current playground is **cloud-native applications, AI-assisted tools, and sys
 | **Data** | `PostgreSQL` · `MongoDB` · `MySQL` · `Redis` |
 | **Cloud & delivery** | `AWS` · `Google Cloud` · `Docker` · `Kubernetes` · `GitHub Actions` |
 | **AI / ML** | `PyTorch` · `TensorFlow` · `OpenCV` |
+
+</details>
 
 ## ◎  On my radar
 
@@ -65,7 +72,7 @@ My current playground is **cloud-native applications, AI-assisted tools, and sys
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Three-dimensional visualization of GitHub contributions" />
+<img src="./profile-3d-contrib/profile-night-green.svg" width="90%" alt="Three-dimensional visualization of GitHub contributions" />
 
 </div>
 

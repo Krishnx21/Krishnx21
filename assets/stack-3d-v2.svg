@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Developer toolkit architecture</title>
+<desc id="desc">Four illuminated layers represent interface, services, data and cloud delivery.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081521"/><stop offset="1" stop-color="#14152a"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8ca9bf" opacity=".2"/></pattern>
+</defs>
+<rect width="1000" height="300" rx="16" fill="url(#bg)"/><rect width="1000" height="300" rx="16" fill="url(#grid)"/>
+<path d="M420 25v250" stroke="#466074" stroke-opacity=".55"/>
+<text x="28" y="28" fill="#89a8ba" font-size="10" font-family="Consolas,monospace" letter-spacing="2">SYSTEM LAYERS</text>
+
+<g stroke-linejoin="round">
+<path d="M70 221 227 256 227 268 70 233Z" fill="#553467" stroke="#d4a0f5" stroke-opacity=".75"/>
+<path d="M227 256 384 221 384 233 227 268Z" fill="#202b46" stroke="#d4a0f5" stroke-opacity=".75"/>
+<path d="M227 186 384 221 227 256 70 221Z" fill="#553467" stroke="#d4a0f5" stroke-width="2"/>
+<path d="M227 197 337 221 227 245 117 221Z M227 208 286 221 227 234 168 221Z" fill="none" stroke="#d4a0f5" stroke-opacity=".7"/>
+<circle cx="227" cy="221" r="3" fill="#d4a0f5"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M70 172 227 207 227 219 70 184Z" fill="#3b326e" stroke="#a99aff" stroke-opacity=".75"/>
+<path d="M227 207 384 172 384 184 227 219Z" fill="#202b46" stroke="#a99aff" stroke-opacity=".75"/>
+<path d="M227 137 384 172 227 207 70 172Z" fill="#3b326e" stroke="#a99aff" stroke-width="2"/>
+<path d="M227 148 337 172 227 196 117 172Z M227 159 286 172 227 185 168 172Z" fill="none" stroke="#a99aff" stroke-opacity=".7"/>
+<circle cx="227" cy="172" r="3" fill="#a99aff"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M70 123 227 158 227 170 70 135Z" fill="#1e4269" stroke="#6db8ff" stroke-opacity=".75"/>
+<path d="M227 158 384 123 384 135 227 170Z" fill="#202b46" stroke="#6db8ff" stroke-opacity=".75"/>
+<path d="M227 88 384 123 227 158 70 123Z" fill="#1e4269" stroke="#6db8ff" stroke-width="2"/>
+<path d="M227 99 337 123 227 147 117 123Z M227 110 286 123 227 136 168 123Z" fill="none" stroke="#6db8ff" stroke-opacity=".7"/>
+<circle cx="227" cy="123" r="3" fill="#6db8ff"/>
+</g>
+<g stroke-linejoin="round">
+<path d="M70 74 227 109 227 121 70 86Z" fill="#164c50" stroke="#6df5d7" stroke-opacity=".75"/>
+<path d="M227 109 384 74 384 86 227 121Z" fill="#202b46" stroke="#6df5d7" stroke-opacity=".75"/>
+<path d="M227 39 384 74 227 109 70 74Z" fill="#164c50" stroke="#6df5d7" stroke-width="2"/>
+<path d="M227 50 337 74 227 98 117 74Z M227 61 286 74 227 87 168 74Z" fill="none" stroke="#6df5d7" stroke-opacity=".7"/>
+<circle cx="227" cy="74" r="3" fill="#6df5d7"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="450" y="60" font-family="Consolas,monospace" font-size="13" fill="#6df5d7">01</text>
+<text x="491" y="60" font-weight="700" font-size="23" fill="#eef5ff">Interface</text>
+<text x="492" y="83" font-size="16" fill="#b7c9d9">React · Next.js · Vue.js · Tailwind CSS</text></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="450" y="121" font-family="Consolas,monospace" font-size="13" fill="#6db8ff">02</text>
+<text x="491" y="121" font-weight="700" font-size="23" fill="#eef5ff">Services</text>
+<text x="492" y="144" font-size="16" fill="#b7c9d9">Node.js · Express · NestJS · Django</text></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="450" y="182" font-family="Consolas,monospace" font-size="13" fill="#a99aff">03</text>
+<text x="491" y="182" font-weight="700" font-size="23" fill="#eef5ff">Data</text>
+<text x="492" y="205" font-size="16" fill="#b7c9d9">PostgreSQL · MongoDB · MySQL · Redis</text></g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="450" y="243" font-family="Consolas,monospace" font-size="13" fill="#d4a0f5">04</text>
+<text x="491" y="243" font-weight="700" font-size="23" fill="#eef5ff">Cloud &amp; delivery</text>
+<text x="492" y="266" font-size="16" fill="#b7c9d9">AWS · Google Cloud · Docker · GitHub Actions</text></g>
+</svg>
