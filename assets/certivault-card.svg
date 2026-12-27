@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 150" role="img" aria-label="01 / DOCUMENT SECURITY">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#111b30"/><stop offset="1" stop-color="#257c96"/></linearGradient>
+<pattern id="p" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#64f4d0" opacity=".22"/></pattern></defs>
+<rect width="320" height="150" rx="12" fill="url(#b)"/><rect width="320" height="150" rx="12" fill="url(#p)"/>
+<g fill="none" stroke="#64f4d0" opacity=".28"><circle cx="160" cy="72" r="58"/><circle cx="160" cy="72" r="49"/>
+<path d="M0 53h67l18 18h20m110 17h24l18-18h63M28 113h47l15-15h22"/></g>
+<g color="#64f4d0">
+      <path d="M160 28 201 44v26c0 24-19 40-41 49-22-9-41-25-41-49V44Z" fill="#163b50" stroke="currentColor" stroke-width="2"/>
+      <path d="m141 72 13 13 26-29" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="14" y="139" font-family="Consolas,monospace" font-size="9" letter-spacing="1" fill="#64f4d0">01 / DOCUMENT SECURITY</text></svg>

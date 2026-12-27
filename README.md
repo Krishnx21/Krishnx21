@@ -1,35 +1,82 @@
-![Building ideas into products](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=160&section=header&text=Building%20ideas%20into%20products&fontSize=30&fontColor=ffffff)
+<div align="center">
 
-# Hi, I'm Krishna Kumar 👋
+<img src="./assets/studio-hero.svg" width="100%" alt="Krishna Kumar — Full-stack developer and AI explorer" />
 
-**Full-stack developer · AI/ML explorer · India**
+<br />
 
-Building products, exploring ideas, and always learning.
+**[GitHub](https://github.com/Krishnx21) · [LinkedIn](https://www.linkedin.com/in/krishna-kumar9870/) · [LeetCode](https://leetcode.com/u/krishnx_21/)**
 
-[GitHub](https://github.com/Krishnx21) · [LinkedIn](https://www.linkedin.com/in/krishna-kumar9870/) · [LeetCode](https://leetcode.com/u/krishnx_21/)
+</div>
+
+## ✦  The person behind the commits
+
+Hey, I'm **Krishna Kumar**, a developer based in India. I enjoy taking an idea from its first sketch to a working product, connecting thoughtful interfaces with reliable backends along the way.
+
+My current playground is **cloud-native applications, AI-assisted tools, and system design**. I like projects that solve a real problem and leave me with something new to learn.
+
+> Build with curiosity. Ship with intention. Keep learning.
+
+## ◈  Featured builds
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/Krishnx21/CertiVault"><img src="./assets/certivault-card.svg" alt="CertiVault security illustration" width="100%" /></a>
+<br /><strong><a href="https://github.com/Krishnx21/CertiVault">CertiVault ↗</a></strong>
+<br />A cloud-native document vault with verification, sharing, audit trails and role-based permissions.
+<br /><br /><sub>TypeScript · Cloud · RBAC</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Krishnx21/Cloud-File-Sharing-URL"><img src="./assets/cloud-sharing-card.svg" alt="Cloud file sharing illustration" width="100%" /></a>
+<br /><strong><a href="https://github.com/Krishnx21/Cloud-File-Sharing-URL">Cloud File Sharing ↗</a></strong>
+<br />Upload and share files through secure, expirable links.
+<br /><br /><sub>JavaScript · Node.js · REST</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Krishnx21/AI-Resume-Analyzer"><img src="./assets/resume-analyzer-card.svg" alt="AI resume analysis illustration" width="100%" /></a>
+<br /><strong><a href="https://github.com/Krishnx21/AI-Resume-Analyzer">AI Resume Analyzer ↗</a></strong>
+<br />An AI-powered web app that reviews resumes and suggests improvements.
+<br /><br /><sub>JavaScript · AI API</sub>
+</td>
+</tr>
+</table>
+
+[Explore all repositories →](https://github.com/Krishnx21?tab=repositories)
+
+## ⌘  Developer toolkit
+
+| Layer | Technologies |
+| --- | --- |
+| **Languages** | `TypeScript` · `JavaScript` · `Python` · `Java` · `C++` |
+| **Frontend** | `React` · `Next.js` · `Vue.js` · `Tailwind CSS` |
+| **Backend** | `Node.js` · `Express` · `NestJS` · `Django` |
+| **Data** | `PostgreSQL` · `MongoDB` · `MySQL` · `Redis` |
+| **Cloud & delivery** | `AWS` · `Google Cloud` · `Docker` · `Kubernetes` · `GitHub Actions` |
+| **AI / ML** | `PyTorch` · `TensorFlow` · `OpenCV` |
+
+## ◎  On my radar
+
+- **Building** — CertiVault and AI-powered developer tools.
+- **Exploring** — LLM applications, distributed systems and cloud architecture.
+- **Practicing** — Data structures and algorithms on [LeetCode](https://leetcode.com/u/krishnx_21/).
+- **Open to** — Collaborations, open-source projects and thoughtful conversations.
+
+## ↗  GitHub activity
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Three-dimensional visualization of GitHub contributions" />
+
+</div>
+
+## ✉  Let's connect
+
+Have an interesting problem or a project in mind? I'd love to hear about it.
+
+**[Connect on LinkedIn ↗](https://www.linkedin.com/in/krishna-kumar9870/)** · **[Find me on GitHub ↗](https://github.com/Krishnx21)**
 
 ---
 
-## About me
-
-I'm building CertiVault and AI tools while exploring system design, LLMs, and cloud architecture. I'm open to collaborations, open source, and good conversations.
-
-## Featured projects
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [CertiVault](https://github.com/Krishnx21/CertiVault) | A cloud-native document vault to store, verify, share, and track documents, with audit trails and role-based permissions. | TypeScript · Cloud · RBAC |
-| [Cloud File Sharing](https://github.com/Krishnx21/Cloud-File-Sharing-URL) | Upload, store, and share files through expirable secure links. | JavaScript · Node.js · REST |
-| [AI Resume Analyzer](https://github.com/Krishnx21/AI-Resume-Analyzer) | An AI-powered web app that reviews resumes and suggests improvements. | JavaScript · AI API |
-| [Weather App](https://github.com/Krishnx21/Weather) | A real-time weather forecasting app using a public API. | JavaScript · REST API |
-
-## Tech stack
-
-| Area | Tools |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Python, Java, C++ |
-| Frontend | React, Next.js, Vue.js, Tailwind CSS |
-| Backend | Node.js, Express, NestJS, Django |
-| Data | MongoDB, PostgreSQL, MySQL, Redis |
-| Cloud & tooling | AWS, Google Cloud, Docker, Kubernetes, GitHub Actions |
-| AI/ML | TensorFlow, PyTorch, OpenCV |
+<div align="center">
+<sub>✦ &nbsp; Krishna Kumar · Krishnx21 &nbsp; / &nbsp; Built with curiosity</sub>
+</div>
