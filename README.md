@@ -2,53 +2,51 @@
 
 <img src="./assets/profile-hero-3d-v2.jpg" width="100%" alt="Krishna Kumar — Full-stack developer and AI explorer, with a luminous glass crystal above a titanium platform" />
 
-<br />
-
-**[GitHub](https://github.com/Krishnx21) · [LinkedIn](https://www.linkedin.com/in/krishna-kumar9870/) · [LeetCode](https://leetcode.com/u/krishnx_21/)**
+<p>
+  <a href="https://www.linkedin.com/in/krishna-kumar9870/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Krishnx21?tab=repositories"><strong>Repositories ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/krishnx_21/"><strong>LeetCode ↗</strong></a>
+</p>
 
 </div>
 
-## ✦  The person behind the commits
+I'm **Krishna Kumar**, a full-stack developer based in India. I build tools for working with documents, from sharing a file by QR code to getting feedback on a résumé.
 
-Hey, I'm **Krishna Kumar**, a developer based in India. I enjoy taking an idea from its first sketch to a working product, connecting thoughtful interfaces with reliable backends along the way.
+Right now I'm building **CertiVault**. One question keeps coming up in my work on sharing permissions — how do you make it obvious who can see a file?
 
-My current playground is **cloud-native applications, AI-assisted tools, and system design**. I like projects that solve a real problem and leave me with something new to learn.
-
-> Build with curiosity. Ship with intention. Keep learning.
-
-## ◈  Featured builds
+## 01 · Selected projects
 
 <table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Krishnx21/CertiVault"><img src="./assets/certivault-3d-v2.jpg" alt="3D titanium document vault with a glowing shield" width="100%" /></a>
 <br /><strong><a href="https://github.com/Krishnx21/CertiVault">CertiVault ↗</a></strong>
-<br />A cloud-native document vault with verification, sharing, audit trails and role-based permissions.
-<br /><br /><sub>TypeScript · Cloud · RBAC</sub>
+<br />Verify documents, invite viewers and revoke access to selected files.
+<br /><br /><sub>TypeScript · React · MongoDB</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Krishnx21/Cloud-File-Sharing-URL"><img src="./assets/cloud-sharing-3d-v2.jpg" alt="3D sapphire cloud above a storage platform" width="100%" /></a>
 <br /><strong><a href="https://github.com/Krishnx21/Cloud-File-Sharing-URL">Cloud File Sharing ↗</a></strong>
-<br />Upload and share files through secure, expirable links.
-<br /><br /><sub>JavaScript · Node.js · REST</sub>
+<br />Share files by link or QR code and track downloads in a dashboard.
+<br /><br /><sub>Node.js · Express · Cloudinary</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Krishnx21/AI-Resume-Analyzer"><img src="./assets/resume-analyzer-3d-v2.jpg" alt="3D lavender glass document with an illuminated sparkle" width="100%" /></a>
 <br /><strong><a href="https://github.com/Krishnx21/AI-Resume-Analyzer">AI Resume Analyzer ↗</a></strong>
-<br />An AI-powered web app that reviews resumes and suggests improvements.
-<br /><br /><sub>JavaScript · AI API</sub>
+<br />Upload a PDF résumé to find missing keywords and get targeted edits.
+<br /><br /><sub>React · PDF.js · AI API</sub>
 </td>
 </tr>
 </table>
 
-[Explore all repositories →](https://github.com/Krishnx21?tab=repositories)
+[Explore CertiVault’s architecture →](https://github.com/Krishnx21/CertiVault#architecture)
 
-## ⌘  Developer toolkit
+## 02 · My stack
 
-<img src="./assets/stack-3d-v2.svg" width="100%" alt="Layered architecture diagram showing interface, services, data and cloud delivery technologies" />
+<img src="./assets/layers.svg" width="100%" alt="Layered architecture diagram showing interface, services, data and cloud delivery technologies" />
 
 <details>
-<summary>Full technology list</summary>
+<summary>Languages, frameworks and machine learning tools</summary>
 
 | Layer | Technologies |
 | --- | --- |
@@ -61,29 +59,28 @@ My current playground is **cloud-native applications, AI-assisted tools, and sys
 
 </details>
 
-## ◎  On my radar
+## 03 · Contributions
 
-- **Building** — CertiVault and AI-powered developer tools.
-- **Exploring** — LLM applications, distributed systems and cloud architecture.
-- **Practicing** — Data structures and algorithms on [LeetCode](https://leetcode.com/u/krishnx_21/).
-- **Open to** — Collaborations, open-source projects and thoughtful conversations.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./output/github-contribution-grid-snake-dark.svg" />
+  <img src="./output/github-contribution-grid-snake.svg" width="100%" alt="A snake tracing my GitHub contributions" />
+</picture>
 
-## ↗  GitHub activity
+<details>
+<summary>View my contribution history in 3D</summary>
+<br />
+<img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="My GitHub contributions plotted as a 3D skyline" />
+</details>
 
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-green.svg" width="90%" alt="Three-dimensional visualization of GitHub contributions" />
-
-</div>
-
-## ✉  Let's connect
-
-Have an interesting problem or a project in mind? I'd love to hear about it.
-
-**[Connect on LinkedIn ↗](https://www.linkedin.com/in/krishna-kumar9870/)** · **[Find me on GitHub ↗](https://github.com/Krishnx21)**
-
----
+<br />
 
 <div align="center">
-<sub>✦ &nbsp; Krishna Kumar · Krishnx21 &nbsp; / &nbsp; Built with curiosity</sub>
+
+### Let's build something together
+
+I'm exploring cloud architecture, system design and language models.<br />
+Working on an open-source tool in one of those areas? [Tell me about it on LinkedIn ↗](https://www.linkedin.com/in/krishna-kumar9870/)
+
+<img src="./assets/flow.svg" width="100%" alt="" />
+
 </div>
